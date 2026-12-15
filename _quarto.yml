@@ -19,6 +19,9 @@ website:
       - href: projects.qmd
         text: Research & Projects
 
+      - href: resume.qmd
+        text: Resume
+
 format:
   html:
     theme: cosmo
