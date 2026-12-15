@@ -49,3 +49,19 @@ Following graduation, I hope to pursue a career in environmental conservation, e
 
 My long-term goal is to contribute to coastal restoration and blue carbon projects that combine environmental science, fieldwork, and practical climate solutions.
 
+
+---
+
+## A Glimpse Into My Life
+
+::: {layout-ncol=2}
+
+![Exploring the Pacific Northwest](images/waterfall.png)
+
+![Studying abroad in Copenhagen, Denmark](images/CPH-Nyhaven-cover.jpg)
+
+![Enjoying the great outdoors](images/HIGH_LAKES_MEDIUM_RES_JONATHON_CHANDLER_17-large-1.jpg)
+
+![Giving back to my community](images/dog.png)
+
+:::
