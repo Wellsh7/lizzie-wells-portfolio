@@ -56,12 +56,12 @@ My long-term goal is to contribute to coastal restoration and blue carbon projec
 
 ::: {layout-ncol=2}
 
-![Exploring the Pacific Northwest](images/waterfall.png)
+![Exploring the Pacific Northwest](images/waterfall.PNG)
 
-![Studying abroad in Copenhagen, Denmark](images/CPH-Nyhaven-cover.jpg)
+![Studying abroad in Copenhagen, Denmark](images/CPN-Nyhaven-cover.jpg)
+
+![My passion for animal rescue](images/dog.PNG)
 
 ![Enjoying the great outdoors](images/HIGH_LAKES_MEDIUM_RES_JONATHON_CHANDLER_17-large-1.jpg)
-
-![Giving back to my community](images/dog.png)
 
 :::
