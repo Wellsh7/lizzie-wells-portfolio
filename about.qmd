@@ -1,9 +1,51 @@
+
 ---
-title: "About"
+title: "About Me"
+subtitle: "A little more about who I am"
+toc: true
 ---
 
-About this site
+## Where I'm From
 
-```{r}
-1 + 1
-```
+Originally from Bend, Oregon, I grew up surrounded by mountains, forests, rivers, and incredible natural landscapes. Growing up in the Pacific Northwest inspired my love for the outdoors and ultimately influenced my decision to pursue a career in environmental science.
+
+I am passionate about exploring and protecting the natural world so that future generations can continue to experience the remarkable ecosystems we have today.
+
+## My Academic Journey
+
+I received my Bachelor of Science in Ecosystem Science & Sustainability from Colorado State University, where I developed a foundation in ecosystem processes, environmental research, sustainability, and geospatial analysis.
+
+I am currently pursuing my Professional Science Master's in Ecosystem Science & Sustainability, focusing on Carbon Management and Sustainable Food Systems.
+
+Through my graduate coursework, I have expanded my understanding of greenhouse gas inventories, carbon sequestration, environmental policy, environmental data science, and natural climate solutions.
+
+## Studying Abroad
+
+During my undergraduate education, I spent a semester studying abroad in Copenhagen, Denmark.
+
+This experience allowed me to explore international approaches to sustainability, waste management, sustainable food systems, and marine ecosystem conservation. Living in a city that breathes sustainability and work/life balance changed my perspective on not only my future career goals, but also my self discovery. 
+
+One of my academic projects examined kelp forest decline associated with sea urchin overgrazing. This experience further developed my interest in marine ecosystems and coastal conservation.
+
+## Leadership and Community Involvement
+
+### Sustainability Initiatives
+
+During my undergraduate experience, I served as Sustainability Chair for Kappa Kappa Gamma. Through this position, I promoted sustainable practices and encouraged resource reuse through a clothing exchange initiative called My Sisters' Closet.
+
+### Animal Rescue
+
+I have volunteered with All Aboard Animal Rescue, assisting with adoption events and fostering over 20 dogs as they transitioned into permanent homes.
+
+## Life Outside the Classroom
+
+Outside of academics, I enjoy spending time outdoors, traveling, skiing, camping, and enjoy impromptu adventures with my friends! 
+
+I am always looking for opportunities to experience new environments and learn more about the natural world community engagement
+
+## Looking Ahead
+
+Following graduation, I hope to pursue a career in environmental conservation, ecosystem restoration, and carbon management.
+
+My long-term goal is to contribute to coastal restoration and blue carbon projects that combine environmental science, fieldwork, and practical climate solutions.
+
