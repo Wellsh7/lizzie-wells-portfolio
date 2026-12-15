@@ -1,6 +1,7 @@
+
 ---
 title: "Lizzie Wells"
-subtitle: "Environmental Science & Sustainability"
+subtitle: "Ecosystem Science & Sustainability"
 image: images/pic.png
 toc: false
 
@@ -13,3 +14,46 @@ about:
       icon: github
       href: https://github.com/wellsh7
 ---
+
+## Welcome!
+
+I am Lizzie Wells, an Ecosystem Science & Sustainability graduate student at Colorado State University, focusing on Carbon Management and Sustainable Food Systems.
+
+As an emerging environmental professional, I am passionate about contributing to practical climate solutions, ecosystem conservation, and sustainable resource management.
+
+I am particularly interested in carbon management and the potential for natural ecosystems to sequester carbon and mitigate climate change.
+
+Originally from Bend, Oregon, I grew up immersed in nature and have continued to expand my love for the outdoors through my education, travels, and professional experiences.
+
+---
+
+## Professional Interests
+
+- Greenhousegas management
+- Climate conservation
+- Ecosystem restoration
+- Carbon sequestration
+- Environmental data science
+- Sustainable resource management
+
+---
+
+## Education
+
+**Colorado State University**
+
+Professional Science Master's in Ecosystem Science & Sustainability
+
+- Carbon Management and Sustainable Food Systems
+- Expected graduation: May 2027
+
+**Colorado State University**
+
+Bachelor of Science in Ecosystem Science & Sustainability
+
+---
+
+## Professional Opportunities
+
+I am currently seeking a summer 2027 internship in the environmental field, with particular interest in ecosystem restoration, conservation, environmental consulting, and carbon management.
+
