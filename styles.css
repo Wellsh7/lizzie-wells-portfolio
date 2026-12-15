@@ -1,82 +1,124 @@
 /* Lizzie Wells Portfolio Styling */
 
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;500;600&display=swap');
+
+/* Color palette */
+:root {
+  --brown-dark: #6B4F3A;
+  --brown-medium: #8B6A52;
+  --turquoise: #5FA8A0;
+  --pink-light: #F4D6D6;
+  --cream: #FCF8F5;
+  --text-dark: #3F332C;
+}
+
 /* Overall page */
 body {
-  background-color: #F7F4ED;
-  color: #2F3E34;
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  line-height: 1.7;
+  background-color: var(--cream);
+  color: var(--text-dark);
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
 }
 
 /* Headings */
 h1, h2, h3, h4 {
-  color: #234B45;
-  font-family: Georgia, "Times New Roman", serif;
+  color: var(--brown-dark);
+  font-family: 'Lora', serif;
   font-weight: 700;
+}
+
+h1 {
+  font-size: 2.7rem;
+}
+
+h2 {
+  font-size: 2rem;
+  border-bottom: 2px solid var(--pink-light);
+  padding-bottom: 8px;
+}
+
+h3 {
+  font-size: 1.4rem;
 }
 
 /* Navbar */
 .navbar {
-  background-color: #234B45 !important;
+  background-color: var(--brown-dark) !important;
 }
 
 .navbar-brand,
 .navbar-nav .nav-link {
-  color: #FFFFFF !important;
-  font-weight: 500;
+  color: white !important;
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 600;
 }
 
 .navbar-nav .nav-link:hover {
-  color: #D9C6A5 !important;
+  color: var(--pink-light) !important;
 }
 
 /* Links */
 a {
-  color: #52796F;
+  color: var(--turquoise);
+  font-weight: 600;
 }
 
 a:hover {
-  color: #234B45;
+  color: var(--brown-medium);
 }
 
 /* Buttons */
 .btn-primary {
-  background-color: #234B45;
-  border-color: #234B45;
+  background-color: var(--turquoise);
+  border-color: var(--turquoise);
   color: white;
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 600;
+  border-radius: 8px;
 }
 
 .btn-primary:hover {
-  background-color: #52796F;
-  border-color: #52796F;
+  background-color: var(--brown-medium);
+  border-color: var(--brown-medium);
   color: white;
 }
 
 /* Project cards */
 .project-card {
-  background-color: #FFFFFF;
-  border: 1px solid #D8E1D9;
-  border-left: 5px solid #52796F;
-  border-radius: 12px;
+  background-color: white;
+  border: 1px solid #EADDDD;
+  border-left: 6px solid var(--turquoise);
+  border-radius: 14px;
   padding: 24px;
   margin-bottom: 24px;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
 }
 
 /* Images */
 img {
-  border-radius: 10px;
+  border-radius: 12px;
 }
 
 /* Footer */
 .nav-footer {
-  background-color: #E7ECE8;
-  color: #234B45;
+  background-color: var(--pink-light);
+  color: var(--brown-dark);
 }
 
-/* Embedded resume iframe */
+/* Resume iframe */
 iframe {
-  border: 1px solid #D8E1D9;
+  border: 1px solid #E5D7D0;
   border-radius: 10px;
   background-color: white;
+}
+
+/* Optional section boxes if you use them later */
+.interest-box {
+  background-color: #FFF7F7;
+  border-left: 5px solid var(--turquoise);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 16px;
 }
