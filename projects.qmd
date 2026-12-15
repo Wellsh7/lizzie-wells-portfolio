@@ -35,6 +35,7 @@ We evaluated the importance of collaborative governance, nongovernmental organiz
 
 This project strengthened my understanding of how environmental science, water law, and international cooperation can be integrated to achieve ecosystem restoration goals.
 
+[View Full Presentation (PDF)](pdfs/colorado-river.pdf){.btn .btn-primary}
 :::
 
 ## Carbon Management & Environmental Data Science
@@ -59,6 +60,8 @@ Using state-level greenhouse gas inventory data from the Environmental Protectio
 - Forest carbon sequestration declined over time, while cropland demonstrated a slight increase in sequestration.
 
 Our findings highlighted the importance of protecting forest carbon sinks while improving agricultural land management practices to support climate change mitigation.
+
+[View Full Presentation (PDF)](pdfs/carbon-flux.pdf){.btn .btn-primary}
 
 :::
 
@@ -90,6 +93,8 @@ The analysis identified approximately 171,745 acres of potentially suitable wolv
 
 This project demonstrated how geospatial tools can support wildlife conservation, habitat identification, and informed environmental management decisions.
 
+[View GIS Poster and Maps (PDF)](pdfs/wolverine.pdf){.btn .btn-primary}
+
 :::
 
 ## Environmental Policy & Biodiversity Conservation
@@ -120,6 +125,8 @@ Our group investigated ecological impacts associated with oil and gas developmen
 My policy research focused on understanding existing regulatory approaches and identifying opportunities to better incorporate rare plant and invertebrate conservation into land-use decisions.
 
 This experience strengthened my understanding of environmental regulation, applied conservation science, interdisciplinary collaboration, and the importance of responsible communication of sensitive ecological data.
+
+[View Capstone Presentation (PDF)](pdfs/capstone.pdf){.btn .btn-primary}
 
 :::
 
@@ -160,6 +167,8 @@ Using openLCA and the EPA's U.S. Environmentally-Extended Input-Output (USEEIO v
 - Uncertainty analysis did not change the overall ranking of the two packaging materials within the modeled production boundary.
 
 This project strengthened my understanding of industrial sustainability, greenhouse gas emissions, supply chain impacts, and the importance of evaluating system boundaries when comparing the environmental performance of products.
+
+[Read Full Research Report (PDF)](pdfs/lca.pdf){.btn .btn-primary}
 
 :::
 
