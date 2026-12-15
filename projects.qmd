@@ -35,7 +35,7 @@ We evaluated the importance of collaborative governance, nongovernmental organiz
 
 This project strengthened my understanding of how environmental science, water law, and international cooperation can be integrated to achieve ecosystem restoration goals.
 
-[View Full Presentation (PDF)](pdfs/colorado-river.pdf){.btn .btn-primary}
+[View Full Presentation (PDF)](pdfs/Colorado-river.pdf){.btn .btn-primary}
 :::
 
 ## Carbon Management & Environmental Data Science
@@ -93,7 +93,7 @@ The analysis identified approximately 171,745 acres of potentially suitable wolv
 
 This project demonstrated how geospatial tools can support wildlife conservation, habitat identification, and informed environmental management decisions.
 
-[View GIS Poster and Maps (PDF)](pdfs/wolverine.pdf){.btn .btn-primary}
+[View GIS Poster and Maps (PDF)](pdfs/Wolverine.pdf){.btn .btn-primary}
 
 :::
 
