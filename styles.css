@@ -122,3 +122,74 @@ iframe {
   padding: 18px;
   margin-bottom: 16px;
 }
+
+/* --- Homepage styling improvements --- */
+
+/* Make the homepage layout feel softer */
+.quarto-about-trestles {
+  gap: 2rem;
+}
+
+/* Left profile panel */
+.quarto-about-trestles .about-entity {
+  background: linear-gradient(180deg, #FFF8F8 0%, #FDF1F1 100%);
+  padding: 28px 24px;
+  border-radius: 22px;
+  border: 2px solid #F4D6D6;
+  box-shadow: 0 8px 22px rgba(107, 79, 58, 0.10);
+}
+
+/* Profile image border/frame */
+.quarto-about-trestles .about-image {
+  border: 6px solid #5FA8A0;
+  outline: 4px solid #F4D6D6;
+  outline-offset: 6px;
+  border-radius: 20px;
+  box-shadow: 0 10px 24px rgba(95, 168, 160, 0.18);
+}
+
+/* Name and subtitle under photo */
+.quarto-about-trestles .about-entity h1,
+.quarto-about-trestles .about-entity .about-links,
+.quarto-about-trestles .about-entity .about-contents,
+.quarto-about-trestles .about-entity p {
+  text-align: center;
+}
+
+.quarto-about-trestles .about-entity .about-links .btn {
+  background-color: #F4D6D6;
+  border: 1px solid #D9B4B4;
+  color: #6B4F3A;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.quarto-about-trestles .about-entity .about-links .btn:hover {
+  background-color: #5FA8A0;
+  border-color: #5FA8A0;
+  color: white;
+}
+
+/* Right content side on homepage */
+.quarto-about-trestles .about-contents {
+  background-color: rgba(255, 255, 255, 0.55);
+  padding: 18px 26px;
+  border-radius: 18px;
+  border: 1px solid #F1E3E3;
+}
+
+/* Add a little turquoise accent to homepage section headings */
+.quarto-about-trestles .about-contents h2 {
+  color: #5FA8A0;
+  border-bottom: 2px solid #F4D6D6;
+  padding-bottom: 6px;
+  margin-top: 1.5rem;
+}
+
+/* Slightly soften horizontal rules */
+hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(to right, #F4D6D6, #5FA8A0, #F4D6D6);
+  margin: 2rem 0;
+}
