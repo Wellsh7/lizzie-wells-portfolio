@@ -1,0 +1,156 @@
+
+---
+title: "Research & Projects"
+subtitle: "Exploring environmental challenges through science, policy, and data"
+toc: true
+---
+
+Throughout my undergraduate and graduate education in Ecosystem Science & Sustainability, I have had the opportunity to explore a variety of environmental challenges through scientific research, statistical analysis, geospatial modeling, and policy evaluation.
+
+The following projects showcase my academic experiences, technical skills, and growing interests in environmental conservation and sustainable resource management.
+
+## Ecosystem Restoration & Water Governance
+
+::: {.project-card}
+
+### Colorado River Delta Pulse Flow
+
+**Project Type:** Graduate Water Law Research Presentation
+
+**Collaborator:** Lexi Bell
+
+**Skills:** Environmental policy, scientific research, interstate and international water governance, ecosystem restoration
+
+This project examined the 2014 Colorado River Delta pulse flow authorized under Minute 319 of the 1944 Water Treaty between the United States and Mexico.
+
+Our research explored how approximately 105,000 acre-feet of water was released over eight weeks to mimic historical spring flooding and support ecological restoration in the Colorado River Delta.
+
+We evaluated the importance of collaborative governance, nongovernmental organizations, environmental water allocations, and scientific monitoring in restoring a historically degraded ecosystem.
+
+**Key Findings**
+
+- Bird abundance increased by 20% and bird diversity increased by 42% during the pulse flow.
+- Vegetation greenness increased by 16%.
+- Native cottonwood and willow regeneration benefited from targeted restoration efforts.
+
+This project strengthened my understanding of how environmental science, water law, and international cooperation can be integrated to achieve ecosystem restoration goals.
+
+:::
+
+## Carbon Management & Environmental Data Science
+
+::: {.project-card}
+
+### Carbon Emissions in Cropland vs. Forest Land in Colorado
+
+**Collaborator:** Nik Clark
+
+**Skills:** R programming, ggplot2, greenhouse gas accounting, statistical analysis, data visualization
+
+This project investigated differences in net greenhouse gas fluxes between forest land and cropland in Colorado from 1990 to 2022.
+
+Using state-level greenhouse gas inventory data from the Environmental Protection Agency, we applied descriptive statistics, Welch's two-sample t-test, linear regression, and data visualization to evaluate differences in carbon sequestration between land types.
+
+**Key Findings**
+
+- Forest land had an average annual net greenhouse gas flux of -8.45 MMT CO2e.
+- Cropland had an average annual net greenhouse gas flux of -2.37 MMT CO2e.
+- The difference between land types was statistically significant in our analysis (p < 0.001).
+- Forest carbon sequestration declined over time, while cropland demonstrated a slight increase in sequestration.
+
+Our findings highlighted the importance of protecting forest carbon sinks while improving agricultural land management practices to support climate change mitigation.
+
+:::
+
+## Geospatial Analysis & Wildlife Conservation
+
+::: {.project-card}
+
+### Suitable Areas for Wolverine Reintroduction in Larimer County, Colorado
+
+**Project Type:** Individual GIS Habitat Suitability Analysis
+
+**Skills:** ArcGIS Pro, raster analysis, spatial modeling, buffer analysis, cartography
+
+This project evaluated potential habitat suitability for wolverine reintroduction in Larimer County, Colorado.
+
+Using GIS, I conducted a spatial suitability analysis based on environmental conditions necessary for wolverine habitat, including elevation, persistent snowpack, distance from roads, and land ownership.
+
+**Methods**
+
+- Reclassified elevation data to identify areas above 9,000 feet.
+- Created 0.5-mile buffers around roads to account for human disturbance.
+- Identified areas of persistent snowpack.
+- Combined spatial criteria using raster overlay techniques.
+- Calculated suitable habitat acreage and evaluated land ownership.
+
+**Key Findings**
+
+The analysis identified approximately 171,745 acres of potentially suitable wolverine habitat, representing approximately 10% of Larimer County.
+
+This project demonstrated how geospatial tools can support wildlife conservation, habitat identification, and informed environmental management decisions.
+
+:::
+
+## Environmental Policy & Biodiversity Conservation
+
+::: {.project-card}
+
+### Biological Resources Working Group: Oil and Gas Impacts on Rare Plants and Invertebrates
+
+**Project Type:** Undergraduate Capstone
+
+**Stakeholders:** Colorado Natural Heritage Program, Colorado Parks and Wildlife, and Denver Botanic Gardens
+
+**Skills:** Environmental policy research, literature review, stakeholder collaboration, biodiversity conservation, scientific communication
+
+This collaborative capstone project examined the environmental impacts of oil and gas development on rare plants and invertebrates in Colorado.
+
+The project was developed to support the Biological Resources Working Group in addressing conservation gaps associated with Colorado Senate Bill 19-181 and improving protections for biological resources.
+
+Our group investigated ecological impacts associated with oil and gas development, existing environmental policies, and geospatial relationships between development and sensitive species habitat.
+
+**Project Deliverables**
+
+- Environmental policy matrix
+- Scientific and policy resource bank
+- ArcGIS StoryMap
+- Geospatial analysis supporting conservation recommendations
+
+My policy research focused on understanding existing regulatory approaches and identifying opportunities to better incorporate rare plant and invertebrate conservation into land-use decisions.
+
+This experience strengthened my understanding of environmental regulation, applied conservation science, interdisciplinary collaboration, and the importance of responsible communication of sensitive ecological data.
+
+:::
+
+## Marine Ecology & Coastal Conservation
+
+::: {.project-card}
+
+### Kelp Forest Ecosystems
+
+**Course:** Ocean Ecosystems & Changing Climate
+
+**Location:** Copenhagen, Denmark
+
+**Skills:** Marine ecosystem research, literature review, climate change analysis, scientific communication
+
+This presentation explored the ecological importance of kelp forests, their environmental requirements, and the threats they face under changing ocean conditions.
+
+The research examined how kelp forests support marine biodiversity, provide habitat, contribute to nutrient cycling, and participate in coastal carbon cycling.
+
+Particular attention was given to the interactions between sea otters, sea urchins, and kelp, demonstrating how changes in predator populations can lead to overgrazing and the formation of urchin barrens.
+
+**Key Research Topics**
+
+- Marine food webs and trophic cascades
+- Sea urchin overgrazing
+- Ocean warming and marine heatwaves
+- Ocean acidification
+- Coastal ecosystem services
+- Blue carbon and marine conservation
+
+This topic contributed to my interest in coastal ecosystem restoration and the potential for marine ecosystems to support climate change mitigation.
+
+:::
+
