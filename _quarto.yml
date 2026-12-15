@@ -8,7 +8,10 @@ project:
 
 website:
   title: "Lizzie Wells"
+
   navbar:
+    background: "#234B45"
+    foreground: "#FFFFFF"
     left:
       - href: index.qmd
         text: Home
@@ -22,11 +25,23 @@ website:
       - href: resume.qmd
         text: Resume
 
+  page-footer:
+    left: "Lizzie Wells"
+    right: "Created with R and Quarto"
+    background: "#E7ECE8"
+
 format:
   html:
-    theme: cosmo
+    theme: minty
     css: styles.css
+    backgroundcolor: "#F7F4ED"
+    fontcolor: "#2F3E34"
+    linkcolor: "#52796F"
+    mainfont: "Segoe UI"
     toc: true
 
 editor: source
+
+
+
 
