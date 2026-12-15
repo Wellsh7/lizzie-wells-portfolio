@@ -1,1 +1,82 @@
-/* css styles */
+/* Lizzie Wells Portfolio Styling */
+
+/* Overall page */
+body {
+  background-color: #F7F4ED;
+  color: #2F3E34;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  color: #234B45;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #234B45 !important;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: #FFFFFF !important;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #D9C6A5 !important;
+}
+
+/* Links */
+a {
+  color: #52796F;
+}
+
+a:hover {
+  color: #234B45;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #234B45;
+  border-color: #234B45;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #52796F;
+  border-color: #52796F;
+  color: white;
+}
+
+/* Project cards */
+.project-card {
+  background-color: #FFFFFF;
+  border: 1px solid #D8E1D9;
+  border-left: 5px solid #52796F;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Images */
+img {
+  border-radius: 10px;
+}
+
+/* Footer */
+.nav-footer {
+  background-color: #E7ECE8;
+  color: #234B45;
+}
+
+/* Embedded resume iframe */
+iframe {
+  border: 1px solid #D8E1D9;
+  border-radius: 10px;
+  background-color: white;
+}
