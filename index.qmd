@@ -1,11 +1,15 @@
 ---
-title: "Wellsh7"
+title: "Lizzie Wells"
+subtitle: "Environmental Science & Sustainability"
+image: images/pic.png
+toc: false
+
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  links:
+    - text: GitHub
+      icon: github
+      href: https://github.com/wellsh7
 ---
-
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
