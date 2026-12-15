@@ -123,34 +123,44 @@ This experience strengthened my understanding of environmental regulation, appli
 
 :::
 
-## Marine Ecology & Coastal Conservation
+
+## Life Cycle Assessment & Sustainable Resource Management
 
 ::: {.project-card}
 
-### Kelp Forest Ecosystems
+### Life Cycle Assessment: Canned vs. Bottled Diet Coke
 
-**Course:** Ocean Ecosystems & Changing Climate
+**Course:** ESS 555
 
-**Location:** Copenhagen, Denmark
+**Collaborators:** Emily Hamre and Anna Cromer
 
-**Skills:** Marine ecosystem research, literature review, climate change analysis, scientific communication
+**Completed:** October 2025
 
-This presentation explored the ecological importance of kelp forests, their environmental requirements, and the threats they face under changing ocean conditions.
+**Skills:** openLCA, life cycle assessment, environmental impact modeling, USEEIO, Microsoft Excel, uncertainty analysis
 
-The research examined how kelp forests support marine biodiversity, provide habitat, contribute to nutrient cycling, and participate in coastal carbon cycling.
+This project evaluated the environmental impacts of aluminum cans compared to polyethylene terephthalate (PET) plastic bottles used for Diet Coke packaging.
 
-Particular attention was given to the interactions between sea otters, sea urchins, and kelp, demonstrating how changes in predator populations can lead to overgrazing and the formation of urchin barrens.
+Our objective was to better understand the environmental trade-offs associated with beverage packaging and provide consumers with information to support more sustainable purchasing decisions.
 
-**Key Research Topics**
+Using openLCA and the EPA's U.S. Environmentally-Extended Input-Output (USEEIO v2.0) model, we conducted a cradle-to-gate life cycle assessment examining raw material extraction, material processing, manufacturing, and transportation.
 
-- Marine food webs and trophic cascades
-- Sea urchin overgrazing
-- Ocean warming and marine heatwaves
-- Ocean acidification
-- Coastal ecosystem services
-- Blue carbon and marine conservation
+**Methods**
 
-This topic contributed to my interest in coastal ecosystem restoration and the potential for marine ecosystems to support climate change mitigation.
+- Life cycle inventory and impact assessment
+- Economic input-output life cycle assessment (EIO-LCA)
+- Process flow diagrams and Sankey diagrams
+- Monte Carlo uncertainty analysis using 1,000 iterations
+- Data visualization and comparative environmental analysis using Excel
+
+**Key Findings**
+
+- PET bottles demonstrated lower greenhouse gas emissions and energy consumption within the cradle-to-gate system boundary.
+- Aluminum production had greater environmental impacts associated with energy-intensive smelting and refining processes.
+- Aluminum's high recyclability could improve its environmental performance when end-of-life processes are considered.
+- Uncertainty analysis did not change the overall ranking of the two packaging materials within the modeled production boundary.
+
+This project strengthened my understanding of industrial sustainability, greenhouse gas emissions, supply chain impacts, and the importance of evaluating system boundaries when comparing the environmental performance of products.
 
 :::
+
 
