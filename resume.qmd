@@ -1,0 +1,16 @@
+
+---
+title: "Resume"
+subtitle: "Education, professional experience, and technical skills"
+toc: false
+---
+
+## Professional Resume
+
+My resume highlights my academic background, environmental research experience, technical skills, leadership, and professional development.
+
+[Download My Resume (PDF)](pdfs/resume.pdf){.btn .btn-primary}
+
+<br>
+
+<iframe src="pdfs/resume.pdf" width="100%" height="1000px" title="Lizzie Wells Resume"></iframe>
