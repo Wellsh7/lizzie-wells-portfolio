@@ -120,23 +120,37 @@ img {
    ========================================== */
 
 /* Left profile panel */
+
+/* ==========================================
+   KELP FOREST PROFILE BACKGROUND
+   ========================================== */
+
 .quarto-about-trestles .about-entity {
-  background-image:
+
+  /* Kelp forest image with a subtle pink overlay */
+
+   background-image:
     linear-gradient(
-      rgba(252, 248, 245, 0.48),
-      rgba(216, 154, 166, 0.28)
+      rgba(252, 248, 245, 0.18),
+      rgba(216, 154, 166, 0.12)
     ),
     url("images/kelp-forest.jpeg") !important;
 
-  background-size: cover !important;
-  background-position: center center !important;
-  background-repeat: no-repeat !important;
+  background-size: cover, cover !important;
+  background-position: center center, center center !important;
+  background-repeat: no-repeat, no-repeat !important;
 
+  /* Keep existing profile box styling */
+  background-color: transparent !important;
   padding: 30px 24px !important;
-  border: 2px solid var(--turquoise) !important;
+
+  /* Preserve turquoise and pink borders */
+  border: 2px solid #5FA8A0 !important;
   border-radius: 24px !important;
+
   box-shadow: 0 8px 25px rgba(107, 79, 58, 0.12) !important;
 }
+
 
 /* PROFILE PHOTO BORDER */
 .quarto-about-trestles .about-entity img.about-image {
